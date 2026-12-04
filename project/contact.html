@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Koweh ICT Centre in Abuja to request printing, design or secretarial services or to register for a computer course.">
+    <meta name="author" content="Emmanuel Koweh Musa">
+    <title>Contact | Koweh ICT Centre</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Poppins:wght@600;700&display=swap">
+    <link rel="stylesheet" href="styles/main.css">
+    <script src="scripts/main.js" defer></script>
+    <script src="scripts/contact.js" defer></script>
+</head>
+<body>
+    <header>
+        <a class="brand" href="index.html">
+            <img src="images/koweh-logo.webp" alt="Koweh ICT Centre logo" width="60" height="60">
+            <span>Koweh ICT Centre</span>
+        </a>
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="training.html">Training</a></li>
+                <li><a href="contact.html" aria-current="page">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h1>Contact us</h1>
+            <p>Tell us what you need and we will call you back. You can also call <a href="tel:+2348039721908">+234 803 972 1908</a>.</p>
+            <form id="enquiry-form">
+                <label for="fullname">Full name</label>
+                <input type="text" id="fullname" name="fullname" autocomplete="name" required>
+
+                <label for="phone">Phone number</label>
+                <input type="tel" id="phone" name="phone" autocomplete="tel" required>
+
+                <label for="service">Service needed</label>
+                <select id="service" name="service" required>
+                    <option value="Design">Graphic design</option>
+                    <option value="Printing">Printing and copying</option>
+                    <option value="Secretarial">Secretarial work</option>
+                    <option value="Online service">Online services</option>
+                    <option value="Training">Training</option>
+                </select>
+
+                <label for="details">Details of your request</label>
+                <textarea id="details" name="details" rows="4" required></textarea>
+
+                <button class="button" type="submit">Send enquiry</button>
+                <p id="form-message" role="status"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <img class="footer-logo" src="images/koweh-logo.webp" alt="" width="48" height="48" loading="lazy">
+        <p>&copy; <span id="currentyear"></span> Koweh Integrated Services Ltd ICT Centre, Abuja, Nigeria</p>
+        <p>Last modification: <span id="lastModified"></span></p>
+        <p><a href="references.html">References</a></p>
+    </footer>
+</body>
+</html>

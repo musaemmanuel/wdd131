@@ -1,0 +1,245 @@
+:root {
+    --green: #11524a;
+    --cream: #f6f3ea;
+    --red: #b3202a;
+    --ink: #1f2a27;
+    --mint: #dcebe6;
+    --white: #ffffff;
+    --heading-font: "Poppins", "Trebuchet MS", sans-serif;
+    --body-font: "Open Sans", "Segoe UI", Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: var(--body-font);
+    font-size: 1rem;
+    line-height: 1.6;
+    color: var(--ink);
+    background-color: var(--cream);
+}
+
+h1, h2, h3 {
+    font-family: var(--heading-font);
+    line-height: 1.25;
+    color: var(--green);
+}
+
+a { color: var(--red); }
+
+:focus-visible {
+    outline: 3px solid var(--red);
+    outline-offset: 2px;
+}
+
+header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem 1.5rem;
+    padding: 0.75rem 1.25rem;
+    background-color: var(--green);
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-family: var(--heading-font);
+    font-weight: 700;
+    font-size: 1.1rem;
+    color: var(--white);
+    text-decoration: none;
+}
+
+.brand img, .footer-logo {
+    border: 2px solid var(--white);
+    border-radius: 50%;
+    background-color: var(--white);
+}
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 1rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+nav a {
+    display: inline-block;
+    padding: 0.4rem 0.2rem;
+    color: var(--white);
+    text-decoration: none;
+    border-bottom: 3px solid transparent;
+}
+
+nav a:hover,
+nav a[aria-current="page"] {
+    border-bottom-color: var(--white);
+}
+
+main {
+    flex: 1;
+    width: 100%;
+    max-width: 62rem;
+    margin: 0 auto;
+    padding: 1.25rem;
+}
+
+main section { margin-bottom: 2rem; }
+
+main h1 { font-size: 1.7rem; margin-top: 0; }
+
+main h2 {
+    display: inline-block;
+    padding-bottom: 0.25rem;
+    font-size: 1.3rem;
+    border-bottom: 3px solid var(--red);
+}
+
+.hero {
+    padding: 1.5rem;
+    background-color: var(--green);
+    border-radius: 0.75rem;
+    color: var(--white);
+}
+
+.hero h1 { color: var(--white); }
+
+.hero p { max-width: 38rem; }
+
+.button {
+    display: inline-block;
+    padding: 0.7rem 1.4rem;
+    font-family: var(--heading-font);
+    font-weight: 700;
+    font-size: 1rem;
+    color: var(--white);
+    text-decoration: none;
+    background-color: var(--red);
+    border: 2px solid var(--white);
+    border-radius: 0.4rem;
+    cursor: pointer;
+}
+
+.button:hover { background-color: #8f1a22; }
+
+.card-grid {
+    display: grid;
+    gap: 1rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.card-grid li {
+    padding: 1rem;
+    background-color: var(--mint);
+    border-left: 5px solid var(--green);
+    border-radius: 0.4rem;
+}
+
+.card-grid h3 { margin: 0 0 0.4rem; font-size: 1.05rem; }
+
+.card-grid p { margin: 0; }
+
+.tag {
+    display: inline-block;
+    margin-top: 0.5rem;
+    padding: 0.1rem 0.6rem;
+    font-size: 0.85rem;
+    color: var(--white);
+    background-color: var(--green);
+    border-radius: 1rem;
+}
+
+.filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.filters button {
+    padding: 0.5rem 1rem;
+    font-family: var(--body-font);
+    font-size: 1rem;
+    color: var(--green);
+    background-color: var(--white);
+    border: 2px solid var(--green);
+    border-radius: 2rem;
+    cursor: pointer;
+}
+
+.filters button[aria-pressed="true"] {
+    color: var(--white);
+    background-color: var(--green);
+}
+
+form {
+    max-width: 34rem;
+    padding: 1.25rem;
+    background-color: var(--mint);
+    border-radius: 0.6rem;
+}
+
+label {
+    display: block;
+    margin-top: 0.9rem;
+    font-weight: 600;
+}
+
+input, select, textarea {
+    display: block;
+    width: 100%;
+    margin-top: 0.3rem;
+    padding: 0.6rem;
+    font-family: var(--body-font);
+    font-size: 1rem;
+    color: var(--ink);
+    background-color: var(--white);
+    border: 1px solid var(--green);
+    border-radius: 0.3rem;
+}
+
+form .button { margin-top: 1.25rem; }
+
+#form-message {
+    margin-top: 1rem;
+    font-weight: 600;
+    color: var(--green);
+}
+
+#form-message.error { color: var(--red); }
+
+footer {
+    padding: 1.25rem;
+    text-align: center;
+    color: var(--white);
+    background-color: var(--green);
+}
+
+footer p { margin: 0.25rem 0; font-size: 0.9rem; }
+
+footer a { color: var(--white); }
+
+.footer-logo { margin-bottom: 0.5rem; }
+
+@media (min-width: 700px) {
+    header { padding: 0.9rem 2rem; }
+    main { padding: 2rem; }
+    main h1 { font-size: 2.1rem; }
+    .hero { padding: 2.5rem; }
+    .card-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (min-width: 1000px) {
+    .card-grid { grid-template-columns: repeat(3, 1fr); }
+}
