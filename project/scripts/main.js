@@ -21,5 +21,31 @@ function showVisitMessage() {
     }
 }
 
+function setupMenu() {
+    const menuButton = document.querySelector("#menu-button");
+    const mainNav = document.querySelector("#main-nav");
+
+    if (!menuButton || !mainNav) {
+        return;
+    }
+
+    menuButton.addEventListener("click", () => {
+        const isOpen = mainNav.classList.toggle("open");
+        menuButton.setAttribute("aria-expanded", isOpen);
+        menuButton.setAttribute("aria-label", isOpen ? "Close menu" : "Open menu");
+        menuButton.innerHTML = isOpen ? "&times;" : "&#9776;";
+    });
+
+    window.addEventListener("resize", () => {
+        if (window.innerWidth >= 700 && mainNav.classList.contains("open")) {
+            mainNav.classList.remove("open");
+            menuButton.setAttribute("aria-expanded", "false");
+            menuButton.setAttribute("aria-label", "Open menu");
+            menuButton.innerHTML = "&#9776;";
+        }
+    });
+}
+
 showFooterInfo();
 showVisitMessage();
+setupMenu();
